@@ -1,1 +1,0 @@
-Here are some guides I have written for use with the program [SSP](http://ssp.shillest.net) and related software.
