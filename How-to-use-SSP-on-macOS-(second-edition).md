@@ -11,7 +11,7 @@ This tutorial will go over the process of using Homebrew and Wineskin-Server to 
 
 ***
 
- 2. Download [Wineskin-Server](https://github.com/Gcenx/WineskinServer) using the same method to download Homebrew; copy the line of code under "Install the new version", paste it into the terminal window and press "enter". Homebrew should install Wineskin-server successfully after a few minutes. You may also be prompted to enter your password for this installation as well.
+ 2. Download [Wineskin-Server](https://github.com/The-Wineskin-Project/WineskinServer) using the same method to download Homebrew; copy the line of code under "Install the new version", paste it into the terminal window and press "enter". Homebrew should install Wineskin-server successfully after a few minutes. You may also be prompted to enter your password for this installation as well.
 
 ![step2.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/steps/step2.png)
 
