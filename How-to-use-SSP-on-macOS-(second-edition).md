@@ -1,7 +1,7 @@
 ![Screenshot 2024-06-14 at 2.53.23 AM.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/Screenshot%202024-06-14%20at%202.53.23%20AM.png)
 # How to use SSP on macOS
 
-This tutorial will go over the process of using Homebrew and Wineskin-Server to install SSP on macOS versions 12 - 14 (may also apply to 10.15 - 11)
+This tutorial will go over the process of using Homebrew and Wineskin-Server (aka Kegworks) to install SSP on macOS versions 12 - 14 (may also apply to 10.15 - 11)
 
 ***
 
@@ -14,6 +14,8 @@ This tutorial will go over the process of using Homebrew and Wineskin-Server to 
  2. Download [Wineskin-Server](https://github.com/The-Wineskin-Project/WineskinServer) using the same method to download Homebrew; copy the line of code under "Install the new version", paste it into the terminal window and press "enter". Homebrew should install Wineskin-server successfully after a few minutes. You may also be prompted to enter your password for this installation as well.
 
 ![step2.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/steps/step2.png)
+
+> * Note: Wineskin-Server has ceased development. The team that made it have since moved on to a similar project called [Kegworks](https://github.com/Kegworks-App/Kegworks). The steps in this guide can be used with the newer software, as they both function very similarly.
 
 ***
 
