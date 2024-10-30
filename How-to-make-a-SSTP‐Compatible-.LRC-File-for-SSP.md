@@ -1,6 +1,6 @@
 ![thumbnail-0.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/lyr/thumbnail-0.png)
 
-# How to make an SSTP-Compatible .LRC File for SSP
+# How to make a SSTP-Compatible .LRC File for SSP
 
 This tutorial will go over the steps to make an SSTP-Compatible .lrc file (lyrics card) to use with SSP. This should make your ghost "sing" the song of your choosing.
 
