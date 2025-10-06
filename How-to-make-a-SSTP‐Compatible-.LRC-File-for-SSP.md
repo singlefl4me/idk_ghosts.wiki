@@ -10,7 +10,7 @@ This tutorial will go over the steps to make an SSTP-Compatible .lrc file (lyric
  * .lrc file maker
   > * Lyritor was the standard for making lyrics cards but has since become buggy in modern environments. This guide will be using [Akari's LRC Maker](https://lrc-maker.github.io/)
  * [kasihen conversion program](https://skrdic.tripod.com/)
-  > * This program was made using Visual Studio Basic 5. As such, the author recommends users install the required runtime files. You may find them [here](https://classicvb.net/tools/).
+  > * This program was made using Visual Basic 5. As such, the author recommends users install the required runtime files. You may find them [here](https://classicvb.net/tools/).
  * text editor
   > * Any text editor can be used. This guide will be using [Visual Studio Code.](https://code.visualstudio.com/)
  * [SSP](https://ssp.shillest.net/)
