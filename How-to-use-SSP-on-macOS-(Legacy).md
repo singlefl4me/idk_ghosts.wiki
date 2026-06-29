@@ -5,6 +5,10 @@ This tutorial will go over the process of using Homebrew and Wineskin-Server (ak
 
 ***
 
+# NOTICE: This tutorial is heavily outdated and has been replaced. Please refer to [this one](https://github.com/singlefl4me/idk_ghosts/wiki/How-to-use-SSP-on-macOS-(second-edition)) for more up-to-date instructions.
+
+***
+
  1. Download [Homebrew](https://brew.sh/) by copying the line of code on the website into a terminal window and pressing "enter". You may be prompted to enter your password at some point during the installation.
 
 ![step1.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/steps/step1.png)
