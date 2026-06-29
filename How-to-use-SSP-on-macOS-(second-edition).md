@@ -5,7 +5,7 @@ This tutorial will go over the process of using Homebrew and ~Wineskin~ Sikarugi
 
 ***
 
- 1. Homebrew
+### 1. Homebrew
 
 Download [Homebrew](https://brew.sh/) by copying the line of code on the website into a terminal window and pressing "enter". You may be prompted to enter your password at some point during the installation.
 
@@ -13,7 +13,7 @@ Download [Homebrew](https://brew.sh/) by copying the line of code on the website
 
 ***
 
- 2. Sikarugir
+### 2. Sikarugir
 
 Download [Sikarugir](https://github.com/Sikarugir-App/Sikarugir) using the same method to download Homebrew; copy the line of code under “How to install”, paste it into the terminal window and press "enter". Homebrew should install Sikarugir successfully after a few minutes. You may be prompted to enter your password for this installation as well.
 
@@ -21,7 +21,7 @@ Download [Sikarugir](https://github.com/Sikarugir-App/Sikarugir) using the same 
 
 ***
 
-3. Sikarugir Creator
+### 3. Sikarugir Creator
 
 Open the Sikarugir Creator app. This will be used to create a wrapper for SSP to run. Creating the wrapper consists of the following:
 
@@ -35,7 +35,7 @@ Then enter the name you would like to save it as and the location you would like
 
 ***
 
-4. Install Fonts
+### 4. Install Fonts
 
 Once the wrapper has been created, click “Launch” to start the wrapper application. Since the executable hasn’t been installed to the wrapper yet, it will first open the configuration window. Before installing SSP, you will need a Japanese font in order for the text to display properly
 
@@ -45,7 +45,7 @@ Click on “Winetricks” to open the WInetricks config window and select the �
 
 ***
 
- 5. Install SSP
+### 5. Install SSP
 
 Download [SSP](https://ssp.shillest.net/) by clicking the "Complete Install Package" on the left. It should be the button closest to the top of the page.
 
@@ -61,7 +61,7 @@ Click “Yes” on the SSP Installer window to proceed to the main SSP Install w
 
 ***
 
- 6. Install Ghosts
+### 6. Install Ghosts
 
 You can now begin installing Ghosts. For beginner users, this guide recommends installing [SSP Angel](https://ukagaka.zichqec.com/ghost/ssp_angel), as it contains helpful tips about the many functions of SSP as well as a general reference for how to use the program.
 
