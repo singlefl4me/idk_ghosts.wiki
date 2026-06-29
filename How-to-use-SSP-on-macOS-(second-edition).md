@@ -25,9 +25,11 @@ Download [Sikarugir](https://github.com/Sikarugir-App/Sikarugir) using the same 
 
 Open the Sikarugir Creator app. This will be used to create a wrapper for SSP to run. Creating the wrapper consists of the following:
 
-   - Click on the “Change” button to select a Wine engine.
-   - Click on the “Create” button to create the wrapper.
-   - Enter the name you would like to save it as and the location you would like to save it in.
+   - Download the latest template version
+   - Click on the “Change” button to select a Wine engine
+   - Click on the “Create” button to create the wrapper
+
+Then enter the name you would like to save it as and the location you would like to save it in.
 
 ![step3_new.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/steps/step3_new.png)
 
@@ -73,9 +75,11 @@ Switch to them by right-clicking the ghost, going to the "Change Ghost" option, 
 
  * Once you have the ghost installed, close the program. Sikarugir may prompt you to locate the proper executable path to be able to launch SSP. This can be chosen in the drop down menu.
 
+![step6_3_new.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/steps/step6_3_new.png)
+
 Save your Sikarugir wrapper to the dock by searching for it in the finder and dragging it to the dock. This wrapper can be used to run SSP at any time.
 
-![step8-1.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/steps/step8-1.png)
+![step6_4_new.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/steps/step6_4_new.png)
 
 You can now use SSP on your Mac!
 
