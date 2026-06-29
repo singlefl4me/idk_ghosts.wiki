@@ -49,7 +49,7 @@ Click on “Winetricks” to open the WInetricks config window and select the �
 
 Download [SSP](https://ssp.shillest.net/) by clicking the "Complete Install Package" on the left. It should be the button closest to the top of the page.
 
-![step5.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/steps/step5.png)
+![step5_new.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/steps/step5_new.png)
 
 Go back to the Sikarugir config window and click "Install Software". On the next window click "Choose Setup Executable". Locate the folder the SSP setup downloaded to and select it.
 
