@@ -53,7 +53,7 @@ Go back to the Sikarugir config window and click "Install Software". On the next
 
 ![step5_2_new.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/steps/step5_2_new.png)
 
-Click “Yes” on the SSP Installer window to proceed to the main SSP Install wizard. You shouldn’t need to change any settings from their defaults. Click “Install” to install SSP into the default directory. After the installer finishes, SSP should automatically start up.
+Click “Yes” on the SSP Installer window to proceed to the main SSP Install wizard. You can choose to change the settings listed here, though you may not need to. Click “Install” to install SSP into the directory listed. After the installer finishes, SSP should automatically start up.
 
 ![step5_3_1_new.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/steps/step5_3_1_new.png)
 
