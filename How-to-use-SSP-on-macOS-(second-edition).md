@@ -1,7 +1,7 @@
 ![Screenshot 2024-06-14 at 2.53.23 AM.png](https://github.com/singlefl4me/singlefl4me/blob/main/img/Screenshot%202024-06-14%20at%202.53.23%20AM.png)
 # How to use SSP on macOS
 
-This tutorial will go over the process of using Homebrew and ~Wineskin~ Sikarugir to install SSP on macOS versions 12 and up. (may also apply to 10.15 - 11)
+This tutorial will go over the process of using Homebrew and ~Wineskin~ ~Kegworks~ Sikarugir to install SSP on macOS versions 12 and up. (may also apply to 10.15 - 11)
 
 ***
 
